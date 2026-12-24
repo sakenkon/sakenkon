@@ -40,7 +40,9 @@
 
 ### 🛠️ Languages & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arch,linux,windows,c,cpp,lua,python,js,html,css,mysql,bash,powershell,vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=arch,linux,windows,c,cpp,lua,python,js&perline=8" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=html,css,mysql,bash,powershell,vscode,git,github&perline=8" />
 </p>
 
 ---
