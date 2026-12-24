@@ -37,7 +37,7 @@
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
   <a href="https://haunt.gg/kon">
-    <img src="https://raw.githubusercontent.com/sakenkon/sakenkon/main/haunt-logo.png" height="28" alt="haunt.gg" />
+    <img src="https://raw.githubusercontent.com/sakenkon/sakenkon/main/haunt-badge.svg" height="28" alt="HAUNT.GG" />
   </a>
 </p>
 
