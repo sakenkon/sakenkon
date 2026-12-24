@@ -33,11 +33,11 @@
   <a href="https://steamcommunity.com/id/sakenkon">
     <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" />
   </a>
-  <a href="https://discord.com/users/659811831686365184">
+<a href="https://discord.com/users/659811831686365184">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
-  <a href="https://haunt.gg/kon">
-    <img src="https://raw.githubusercontent.com/sakenkon/sakenkon/main/haunt-badge.svg" height="28" alt="HAUNT.GG" />
+<a href="https://haunt.gg/kon">
+    <img src="https://img.shields.io/badge/haunt.gg-111111?style=for-the-badge&logo=linktree&logoColor=white" />
   </a>
 </p>
 
