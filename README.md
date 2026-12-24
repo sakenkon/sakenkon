@@ -14,7 +14,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sakenkon&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" alt="views" />
-  <img src="https://img.shields.io/badge/FOLLOWERS-21-1f6feb?style=flat-square" alt="followers" />
   <img src="https://img.shields.io/github/stars/sakenkon?label=STARS&style=flat-square&color=ff385c" alt="stars" />
 </p>
 
