@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/sakenkon/sakenkon/main/banner.gif" width="100%" alt="banner" />
 </p>
 
-<h2 align="center"><code>kon@arch:~$ whoami</code></h2>
+<h2 align="center"><code>whoami</code></h2>
 
 <p align="center">
   <a href="https://github.com/sakenkon">
